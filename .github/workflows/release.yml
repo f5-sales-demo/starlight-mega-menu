@@ -37,7 +37,7 @@ jobs:
       - name: Release attempt 1
         id: release-1
         continue-on-error: true
-        uses: cycjimmy/semantic-release-action@b12c8f6015dc215fe37bc154d4ad456dd3833c90 # v6.0.0
+        uses: cycjimmy/semantic-release-action@ad51787758d9654d5a75150a89a6fa9b3ccef95e # v8.1.4
         with:
           semantic_version: 25.0.9
           extra_plugins: |
@@ -59,7 +59,7 @@ jobs:
         id: release-2
         if: steps.release-1.outcome == 'failure'
         continue-on-error: true
-        uses: cycjimmy/semantic-release-action@b12c8f6015dc215fe37bc154d4ad456dd3833c90 # v6.0.0
+        uses: cycjimmy/semantic-release-action@ad51787758d9654d5a75150a89a6fa9b3ccef95e # v8.1.4
         with:
           semantic_version: 25.0.9
           extra_plugins: |
@@ -81,7 +81,7 @@ jobs:
         id: release-3
         if: steps.release-1.outcome == 'failure' && steps.release-2.outcome == 'failure'
         continue-on-error: true
-        uses: cycjimmy/semantic-release-action@b12c8f6015dc215fe37bc154d4ad456dd3833c90 # v6.0.0
+        uses: cycjimmy/semantic-release-action@ad51787758d9654d5a75150a89a6fa9b3ccef95e # v8.1.4
         with:
           semantic_version: 25.0.9
           extra_plugins: |
